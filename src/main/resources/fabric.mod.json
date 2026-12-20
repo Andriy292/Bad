@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lastbed",
+  "version": "${version}",
+  "name": "Last Bed",
+  "description": "Shows where you last slept: coordinates, distance and a direction arrow on the HUD.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.lastbed.LastBedClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
